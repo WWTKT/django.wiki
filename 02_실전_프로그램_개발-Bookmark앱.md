@@ -16,6 +16,7 @@ Jerome@kakao**bank**
 
 ### 2.1.2 테이블 설계
 테이블설계 내용은 모델 코딩에 반영되고, **models.py** 파일에 코딩
+
 필드명|타입|제약 조건|설명
 -----|-----|-----|-----
 id|integer|PK, Auto Increment|Primary key
